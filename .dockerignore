@@ -1,0 +1,14 @@
+.git
+.github
+.gitlab-ci.yml
+tests
+docs
+__pycache__
+*.py[cod]
+.pytest_cache
+.venv
+venv
+*.md
+*.docx
+Dockerfile
+.dockerignore
